@@ -1,0 +1,246 @@
+<!DOCTYPE html>
+
+<html lang="en">
+
+<head>
+
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>Dashboard | VoiceAI Rescue</title>
+
+<link rel="stylesheet" href="css/style.css">
+
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+
+<script src="https://unpkg.com/@lottiefiles/lottie-player@latest/dist/lottie-player.js"></script>
+
+<style>
+
+.dashboard-layout{
+
+display:flex;
+min-height:100vh;
+
+}
+
+.sidebar{
+
+width:260px;
+
+padding:30px;
+
+border-right:1px solid rgba(255,255,255,.1);
+
+}
+
+.sidebar h2{
+
+color:#ff3b3b;
+
+}
+
+.sidebar ul{
+
+list-style:none;
+padding:0;
+
+}
+
+.sidebar li{
+
+margin:20px 0;
+
+}
+
+.sidebar a{
+
+text-decoration:none;
+color:white;
+
+}
+
+.main{
+
+flex:1;
+padding:40px;
+
+}
+
+.welcome-card{
+
+padding:30px;
+
+border-radius:25px;
+
+display:flex;
+justify-content:space-between;
+align-items:center;
+
+margin-bottom:30px;
+
+}
+
+.dashboard-cards{
+
+display:grid;
+
+grid-template-columns:
+repeat(auto-fit,minmax(250px,1fr));
+
+gap:25px;
+
+}
+
+.d-card{
+
+padding:30px;
+border-radius:20px;
+
+transition:.4s;
+
+}
+
+.d-card:hover{
+
+transform:translateY(-10px);
+
+}
+
+</style>
+
+</head>
+
+<body>
+
+<div class="dashboard-layout">
+
+<div class="sidebar glass">
+
+<h2>
+🚨 VoiceAI
+</h2>
+
+<ul>
+
+<li><a href="dashboard.html">🏠 Dashboard</a></li>
+
+<li><a href="voice.html">🎤 Voice Assistant</a></li>
+
+<li><a href="guidance.html">🩺 Guidance</a></li>
+
+<li><a href="nearby.html">📍 Nearby Help</a></li>
+
+<li><a href="profile.html">👤 Profile</a></li>
+
+</ul>
+
+</div>
+
+<div class="main">
+
+<div class="welcome-card glass">
+
+<div>
+
+<h1>
+
+Welcome Back, <span id="username">
+
+User
+
+</span>
+
+</h1>
+
+<p>
+AI Emergency System Ready
+</p>
+
+</div>
+
+<lottie-player
+
+src="https://assets1.lottiefiles.com/packages/lf20_xlmz9xwm.json"
+
+background="transparent"
+
+speed="1"
+
+style="width:220px;height:220px;"
+
+loop
+
+autoplay>
+
+</lottie-player>
+
+</div>
+
+<div class="dashboard-cards">
+
+<a href="voice.html"
+class="d-card glass">
+
+<h2>🎤</h2>
+
+<h3>Voice Assistant</h3>
+
+<p>
+Detect emergencies using voice.
+</p>
+
+</a>
+
+<a href="guidance.html"
+class="d-card glass">
+
+<h2>🩺</h2>
+
+<h3>Emergency Guidance</h3>
+
+<p>
+AI generated instructions.
+</p>
+
+</a>
+
+<a href="nearby.html"
+class="d-card glass">
+
+<h2>📍</h2>
+
+<h3>Nearby Services</h3>
+
+<p>
+Find hospitals and police.
+</p>
+
+</a>
+
+<a href="profile.html"
+class="d-card glass">
+
+<h2>👤</h2>
+
+<h3>Profile</h3>
+
+<p>
+Manage account details.
+</p>
+
+</a>
+
+</div>
+
+</div>
+
+</div>
+
+<script src="js/dashboard.js"></script>
+
+<script src="js/theme.js"></script>
+
+</body>
+
+</html>

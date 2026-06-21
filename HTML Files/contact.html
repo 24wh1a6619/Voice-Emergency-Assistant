@@ -1,0 +1,209 @@
+<!DOCTYPE html>
+
+<html lang="en">
+
+<head>
+
+<meta charset="UTF-8">
+
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>Contact | VoiceAI Rescue</title>
+
+<link rel="stylesheet" href="css/style.css">
+
+<script src="https://unpkg.com/@lottiefiles/lottie-player@latest/dist/lottie-player.js"></script>
+
+<style>
+
+.contact-container{
+padding:50px;
+}
+
+.contact-card{
+max-width:1100px;
+margin:auto;
+padding:40px;
+border-radius:30px;
+}
+
+.contact-grid{
+display:grid;
+grid-template-columns:1fr 1fr;
+gap:30px;
+margin-top:30px;
+}
+
+.contact-info{
+padding:25px;
+border-radius:20px;
+}
+
+.contact-form-box{
+padding:25px;
+border-radius:20px;
+}
+
+.contact-form-box input,
+.contact-form-box textarea{
+
+width:100%;
+
+padding:15px;
+
+margin-top:10px;
+
+border:none;
+
+border-radius:12px;
+
+outline:none;
+
+}
+
+.contact-form-box textarea{
+height:150px;
+resize:none;
+}
+
+@media(max-width:900px){
+
+.contact-grid{
+grid-template-columns:1fr;
+}
+
+}
+
+</style>
+
+</head>
+
+<body>
+
+<nav class="navbar glass">
+
+<div class="logo">
+📞 Contact Us
+</div>
+
+<ul>
+
+<li><a href="index.html">Home</a></li>
+
+<li><a href="about.html">About</a></li>
+
+<li><a href="dashboard.html">Dashboard</a></li>
+
+</ul>
+
+</nav>
+
+<section class="contact-container">
+
+<div class="contact-card glass">
+
+<center>
+
+<lottie-player
+
+src="https://assets9.lottiefiles.com/packages/lf20_u25cckyh.json"
+
+background="transparent"
+
+speed="1"
+
+style="width:280px;height:280px;"
+
+loop
+
+autoplay>
+
+</lottie-player>
+
+</center>
+
+<h1>
+Get In Touch
+</h1>
+
+<p>
+Have questions, suggestions, or feedback? We'd love to hear from you.
+</p>
+
+<div class="contact-grid">
+
+<div class="contact-info glass">
+
+<h3>📍 Project Information</h3>
+
+<p>
+VoiceAI Rescue
+</p>
+
+<p>
+AI-Powered Emergency Response Platform
+</p>
+
+<p>
+Built using Firebase, Gemini AI, Google Maps API, and Voice Technologies.
+</p>
+
+<br>
+
+<h3>🌐 Connect</h3>
+
+<p>GitHub</p>
+
+<p>LinkedIn</p>
+
+<p>Email</p>
+
+</div>
+
+<div class="contact-form-box glass">
+
+<form>
+
+<input
+type="text"
+placeholder="Your Name"
+required>
+
+<br><br>
+
+<input
+type="email"
+placeholder="Your Email"
+required>
+
+<br><br>
+
+<textarea
+placeholder="Your Message"
+required></textarea>
+
+<br><br>
+
+<button
+type="submit"
+class="btn">
+
+Send Message
+
+</button>
+
+</form>
+
+</div>
+
+</div>
+
+</div>
+
+</section>
+
+<script src="js/theme.js"></script>
+
+</body>
+
+</html>

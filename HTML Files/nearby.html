@@ -1,0 +1,137 @@
+<!DOCTYPE html>
+
+<html lang="en">
+
+<head>
+
+<meta charset="UTF-8">
+
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>Nearby Help</title>
+
+<link rel="stylesheet" href="css/style.css">
+
+<script src="https://unpkg.com/@lottiefiles/lottie-player@latest/dist/lottie-player.js"></script>
+
+<style>
+
+.nearby-container{
+padding:50px;
+}
+
+#map{
+height:500px;
+width:100%;
+border-radius:20px;
+margin-top:20px;
+}
+
+.service-grid{
+display:grid;
+grid-template-columns:repeat(auto-fit,minmax(250px,1fr));
+gap:20px;
+margin-top:30px;
+}
+
+.service-card{
+padding:25px;
+border-radius:20px;
+text-align:center;
+}
+
+</style>
+
+</head>
+
+<body>
+
+<nav class="navbar glass">
+
+<div class="logo">
+📍 Nearby Help
+</div>
+
+<ul>
+
+<li><a href="dashboard.html">Dashboard</a></li>
+
+<li><a href="voice.html">Voice Assistant</a></li>
+
+<li><a href="guidance.html">Guidance</a></li>
+
+</ul>
+
+</nav>
+
+<section class="nearby-container">
+
+<center>
+
+<lottie-player
+
+src="https://assets2.lottiefiles.com/packages/lf20_t24tpvcu.json"
+
+background="transparent"
+
+speed="1"
+
+style="width:280px;height:280px;"
+
+loop
+
+autoplay>
+
+</lottie-player>
+
+</center>
+
+<h1>
+Nearby Emergency Services
+</h1>
+
+<div id="map"></div>
+
+<div class="service-grid">
+
+<div class="service-card glass">
+
+🏥
+
+<h3>Hospitals</h3>
+
+<p>Nearest Hospitals Around You</p>
+
+</div>
+
+<div class="service-card glass">
+
+🚔
+
+<h3>Police Stations</h3>
+
+<p>Nearest Police Support</p>
+
+</div>
+
+<div class="service-card glass">
+
+🚒
+
+<h3>Fire Stations</h3>
+
+<p>Nearest Fire Response Units</p>
+
+</div>
+
+</div>
+
+</section>
+
+<script src="js/maps.js"></script>
+
+<script src="https://maps.googleapis.com/maps/api/js?key=YOUR_MAP_KEY&libraries=places"></script>
+
+</body>
+
+</html>

@@ -1,0 +1,250 @@
+<!DOCTYPE html>
+
+<html lang="en">
+
+<head>
+
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>Login | VoiceAI Rescue</title>
+
+<link rel="stylesheet" href="css/style.css">
+
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+
+<script src="https://unpkg.com/@lottiefiles/lottie-player@latest/dist/lottie-player.js"></script>
+
+<style>
+
+.login-container{
+
+min-height:100vh;
+
+display:flex;
+
+justify-content:center;
+align-items:center;
+
+padding:40px;
+
+gap:40px;
+
+}
+
+.login-left{
+
+flex:1;
+
+max-width:500px;
+
+padding:50px;
+
+border-radius:30px;
+
+}
+
+.login-left h1{
+
+font-size:3rem;
+
+margin-bottom:10px;
+
+}
+
+.login-left p{
+
+opacity:.8;
+
+margin-bottom:30px;
+
+}
+
+.login-right{
+
+flex:1;
+
+display:flex;
+
+justify-content:center;
+align-items:center;
+
+position:relative;
+
+}
+
+.google-login{
+
+width:100%;
+
+padding:18px;
+
+border:none;
+
+border-radius:50px;
+
+font-size:1rem;
+
+font-weight:600;
+
+cursor:pointer;
+
+background:white;
+
+color:black;
+
+transition:.3s;
+
+}
+
+.google-login:hover{
+
+transform:translateY(-3px);
+
+}
+
+.back-link{
+
+display:inline-block;
+
+margin-top:20px;
+
+text-decoration:none;
+
+color:#ff3b3b;
+
+font-weight:600;
+
+}
+
+.security-badge{
+
+position:absolute;
+
+background:#ff3b3b;
+
+padding:10px 15px;
+
+border-radius:20px;
+
+color:white;
+
+font-weight:600;
+
+top:80px;
+
+right:50px;
+
+animation:float 3s infinite;
+
+}
+
+@keyframes float{
+
+0%{
+transform:translateY(0);
+}
+
+50%{
+transform:translateY(-10px);
+}
+
+100%{
+transform:translateY(0);
+}
+
+}
+
+@media(max-width:900px){
+
+.login-container{
+
+flex-direction:column;
+
+}
+
+.login-left{
+
+width:100%;
+
+}
+
+}
+
+</style>
+
+</head>
+
+<body>
+
+<div class="login-container">
+
+<div class="login-left glass">
+
+<h1>
+Welcome Back 👋
+</h1>
+
+<p>
+Login securely using your Google account and access the AI-powered emergency response platform.
+</p>
+
+<button
+class="google-login"
+onclick="googleLogin()">
+
+Continue with Google
+
+</button>
+
+<p style="margin-top:25px;">
+
+Don't have an account?
+
+<a href="signup.html">
+Create Account
+</a>
+
+</p>
+
+<a href="index.html" class="back-link">
+
+← Back To Home
+
+</a>
+
+</div>
+
+<div class="login-right">
+
+<div class="security-badge">
+
+🔐 Secure Login
+
+</div>
+
+<lottie-player
+
+src="https://assets1.lottiefiles.com/packages/lf20_xlmz9xwm.json"
+
+background="transparent"
+
+speed="1"
+
+style="width:500px;height:500px;"
+
+loop
+
+autoplay>
+
+</lottie-player>
+
+</div>
+
+</div>
+
+<script type="module" src="js/auth.js"></script>
+
+</body>
+
+</html>

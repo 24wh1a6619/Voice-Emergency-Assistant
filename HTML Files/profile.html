@@ -1,0 +1,172 @@
+<!DOCTYPE html>
+
+<html lang="en">
+
+<head>
+
+<meta charset="UTF-8">
+
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>Profile</title>
+
+<link rel="stylesheet" href="css/style.css">
+
+<script src="https://unpkg.com/@lottiefiles/lottie-player@latest/dist/lottie-player.js"></script>
+
+<style>
+
+.profile-container{
+padding:50px;
+}
+
+.profile-card{
+max-width:900px;
+margin:auto;
+padding:40px;
+border-radius:30px;
+text-align:center;
+}
+
+.history-box{
+margin-top:30px;
+padding:25px;
+border-radius:20px;
+text-align:left;
+}
+
+.profile-btns{
+margin-top:25px;
+display:flex;
+justify-content:center;
+gap:15px;
+flex-wrap:wrap;
+}
+
+</style>
+
+</head>
+
+<body>
+
+<nav class="navbar glass">
+
+<div class="logo">
+👤 User Profile
+</div>
+
+<ul>
+
+<li><a href="dashboard.html">Dashboard</a></li>
+
+<li><a href="voice.html">Voice Assistant</a></li>
+
+<li><a href="guidance.html">Guidance</a></li>
+
+<li><a href="nearby.html">Nearby Help</a></li>
+
+</ul>
+
+</nav>
+
+<section class="profile-container">
+
+<div class="profile-card glass">
+
+<lottie-player
+
+src="https://assets6.lottiefiles.com/packages/lf20_ktwnwv5m.json"
+
+background="transparent"
+
+speed="1"
+
+style="width:250px;height:250px;margin:auto;"
+
+loop
+
+autoplay>
+
+</lottie-player>
+
+<img
+
+id="avatar"
+
+src="https://via.placeholder.com/150"
+
+style="
+width:150px;
+height:150px;
+border-radius:50%;
+object-fit:cover;
+">
+
+<h2 id="name">
+User Name
+</h2>
+
+<p id="email">
+user@email.com
+</p>
+
+<div class="history-box glass">
+
+<h3>
+Emergency Contacts
+</h3>
+
+<ul>
+
+<li>+91 XXXXX XXXXX</li>
+
+<li>+91 XXXXX XXXXX</li>
+
+</ul>
+
+</div>
+
+<div class="history-box glass">
+
+<h3>
+Emergency History
+</h3>
+
+<ul>
+
+<li>Medical Emergency Analysis</li>
+
+<li>Hospital Search</li>
+
+<li>Voice Emergency Detection</li>
+
+</ul>
+
+</div>
+
+<div class="profile-btns">
+
+<button class="btn">
+
+Edit Profile
+
+</button>
+
+<button class="btn"
+onclick="logout()">
+
+Logout
+
+</button>
+
+</div>
+
+</div>
+
+</section>
+
+<script src="js/profile.js"></script>
+
+</body>
+
+</html>

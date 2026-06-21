@@ -1,0 +1,302 @@
+<!DOCTYPE html>
+
+<html lang="en">
+
+<head>
+
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>VoiceAI Rescue</title>
+
+<link rel="stylesheet" href="css/style.css">
+
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+
+<script src="https://unpkg.com/@lottiefiles/lottie-player@latest/dist/lottie-player.js"></script>
+
+<style>
+
+.hero-premium{
+min-height:90vh;
+display:flex;
+align-items:center;
+justify-content:space-between;
+padding:40px 8%;
+gap:40px;
+}
+
+.hero-left{
+flex:1;
+}
+
+.hero-left h1{
+font-size:4rem;
+font-weight:800;
+line-height:1.1;
+margin-bottom:20px;
+}
+
+.hero-left p{
+font-size:1.1rem;
+opacity:.8;
+max-width:550px;
+margin-bottom:30px;
+}
+
+.highlight{
+color:#ff3b3b;
+}
+
+.hero-right{
+flex:1;
+display:flex;
+justify-content:center;
+align-items:center;
+position:relative;
+}
+
+.sos{
+position:absolute;
+background:#ff3b3b;
+color:white;
+padding:10px 15px;
+border-radius:20px;
+font-weight:600;
+animation:float 3s infinite;
+}
+
+.sos1{
+top:80px;
+right:100px;
+}
+
+.sos2{
+top:120px;
+left:50px;
+}
+
+.stats-premium{
+display:grid;
+grid-template-columns:repeat(3,1fr);
+gap:20px;
+padding:20px 8% 80px;
+}
+
+.stat-box{
+padding:25px;
+border-radius:20px;
+text-align:center;
+}
+
+.stat-box h2{
+color:#ff3b3b;
+font-size:2rem;
+}
+
+@keyframes float{
+0%{transform:translateY(0);}
+50%{transform:translateY(-15px);}
+100%{transform:translateY(0);}
+}
+
+</style>
+
+</head>
+
+<body>
+
+<nav class="navbar glass">
+
+<div class="logo">
+🚨 VoiceAI Rescue
+</div>
+
+<ul>
+
+<li><a href="index.html">Home</a></li>
+
+<li><a href="about.html">About</a></li>
+
+<li><a href="contact.html">Contact</a></li>
+
+<li><a href="login.html">Login</a></li>
+
+</ul>
+
+<button id="themeToggle" class="btn">
+🌙
+</button>
+
+</nav>
+
+<section class="hero-premium">
+
+<div class="hero-left">
+
+<h1>
+
+AI-Powered
+
+<span class="highlight">
+Emergency
+</span>
+
+<br>
+
+Response System
+
+</h1>
+
+<p>
+
+Speak naturally during emergencies and receive instant AI guidance,
+location assistance and nearby emergency support.
+
+</p>
+
+<div class="hero-buttons">
+
+<a href="signup.html" class="btn">
+Get Started
+</a>
+
+<a href="voice.html" class="btn secondary">
+Try Assistant
+</a>
+
+</div>
+
+</div>
+
+<div class="hero-right">
+
+<div class="sos sos1">
+SOS
+</div>
+
+<div class="sos sos2">
+HELP
+</div>
+
+<lottie-player
+
+src="https://assets9.lottiefiles.com/packages/lf20_49rdyysj.json"
+
+background="transparent"
+
+speed="1"
+
+style="width:550px;height:550px;"
+
+loop
+
+autoplay>
+
+</lottie-player>
+
+</div>
+
+</section>
+
+<section class="stats-premium">
+
+<div class="stat-box glass">
+
+<h2>10K+</h2>
+
+<p>Lives Assisted</p>
+
+</div>
+
+<div class="stat-box glass">
+
+<h2>95%</h2>
+
+<p>Detection Accuracy</p>
+
+</div>
+
+<div class="stat-box glass">
+
+<h2>24/7</h2>
+
+<p>Emergency Support</p>
+
+</div>
+
+</section>
+
+<section class="features">
+
+<h2>
+Core Features
+</h2>
+
+<div class="feature-grid">
+
+<div class="feature-card glass">
+
+🎤
+
+<h3>Voice Detection</h3>
+
+<p>
+Emergency voice recognition.
+</p>
+
+</div>
+
+<div class="feature-card glass">
+
+🤖
+
+<h3>Gemini AI</h3>
+
+<p>
+AI-powered emergency analysis.
+</p>
+
+</div>
+
+<div class="feature-card glass">
+
+📍
+
+<h3>Nearby Help</h3>
+
+<p>
+Hospitals, police and fire stations.
+</p>
+
+</div>
+
+<div class="feature-card glass">
+
+🔊
+
+<h3>Voice Guidance</h3>
+
+<p>
+Real-time AI safety instructions.
+</p>
+
+</div>
+
+</div>
+
+</section>
+
+<footer style="padding:30px;text-align:center;">
+
+© 2026 VoiceAI Rescue
+
+</footer>
+
+<script src="js/theme.js"></script>
+
+<script src="js/animations.js"></script>
+
+</body>
+
+</html>

@@ -1,0 +1,194 @@
+<!DOCTYPE html>
+
+<html lang="en">
+
+<head>
+
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>Voice Assistant</title>
+
+<link rel="stylesheet" href="css/style.css">
+
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+
+<script src="https://unpkg.com/@lottiefiles/lottie-player@latest/dist/lottie-player.js"></script>
+
+<style>
+
+.voice-layout{
+
+padding:50px;
+
+}
+
+.voice-header{
+
+text-align:center;
+
+margin-bottom:30px;
+
+}
+
+.voice-box{
+
+max-width:900px;
+
+margin:auto;
+
+padding:40px;
+
+border-radius:30px;
+
+text-align:center;
+
+}
+
+.voice-buttons{
+
+display:flex;
+justify-content:center;
+gap:20px;
+
+margin-top:20px;
+
+}
+
+.voice-result{
+
+margin-top:30px;
+
+padding:25px;
+
+border-radius:20px;
+
+text-align:left;
+
+}
+
+.mic-animation{
+
+margin:20px auto;
+
+}
+
+</style>
+
+</head>
+
+<body>
+
+<nav class="navbar glass">
+
+<div class="logo">
+🎤 Voice Assistant
+</div>
+
+<ul>
+
+<li><a href="dashboard.html">Dashboard</a></li>
+
+<li><a href="guidance.html">Guidance</a></li>
+
+<li><a href="nearby.html">Nearby Help</a></li>
+
+</ul>
+
+</nav>
+
+<section class="voice-layout">
+
+<div class="voice-header">
+
+<h1>
+AI Emergency Voice Assistant
+</h1>
+
+<p>
+Describe your emergency naturally.
+</p>
+
+</div>
+
+<div class="voice-box glass">
+
+<div class="mic-animation">
+
+<lottie-player
+
+src="https://assets7.lottiefiles.com/packages/lf20_8P0iZ0.json"
+
+background="transparent"
+
+speed="1"
+
+style="width:250px;height:250px;margin:auto;"
+
+loop
+
+autoplay>
+
+</lottie-player>
+
+</div>
+
+<div class="voice-buttons">
+
+<button
+class="btn"
+onclick="startListening()">
+
+🎤 Start Listening
+
+</button>
+
+<button
+class="btn"
+onclick="recognition.stop()">
+
+⏹ Stop
+
+</button>
+
+</div>
+
+<div class="voice-result glass">
+
+<h3>
+Recognized Speech
+</h3>
+
+<p id="speechOutput">
+
+Waiting for voice input...
+
+</p>
+
+</div>
+
+<div class="voice-result glass">
+
+<h3>
+Emergency Analysis
+</h3>
+
+<p id="analysis">
+
+Waiting for AI analysis...
+
+</p>
+
+</div>
+
+</div>
+
+</section>
+
+<script src="js/voice.js"></script>
+
+<script src="js/gemini.js"></script>
+
+</body>
+
+</html>

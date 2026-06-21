@@ -1,0 +1,176 @@
+<!DOCTYPE html>
+
+<html lang="en">
+
+<head>
+
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>Emergency Guidance</title>
+
+<link rel="stylesheet" href="css/style.css">
+
+<script src="https://unpkg.com/@lottiefiles/lottie-player@latest/dist/lottie-player.js"></script>
+
+<style>
+
+.guidance-container{
+padding:50px;
+}
+
+.guidance-card{
+max-width:1000px;
+margin:auto;
+padding:40px;
+border-radius:30px;
+}
+
+.guidance-actions{
+margin-top:30px;
+display:flex;
+gap:15px;
+flex-wrap:wrap;
+}
+
+.guidance-section{
+margin-top:25px;
+padding:25px;
+border-radius:20px;
+}
+
+</style>
+
+</head>
+
+<body>
+
+<nav class="navbar glass">
+
+<div class="logo">
+🩺 Emergency Guidance
+</div>
+
+<ul>
+
+<li><a href="dashboard.html">Dashboard</a></li>
+<li><a href="voice.html">Voice Assistant</a></li>
+<li><a href="nearby.html">Nearby Help</a></li>
+
+</ul>
+
+</nav>
+
+<section class="guidance-container">
+
+<div class="guidance-card glass">
+
+<center>
+
+<lottie-player
+
+src="https://assets5.lottiefiles.com/packages/lf20_iorpbol0.json"
+
+background="transparent"
+
+speed="1"
+
+style="width:280px;height:280px;"
+
+loop
+
+autoplay>
+
+</lottie-player>
+
+</center>
+
+<h1>
+AI Emergency Guidance
+</h1>
+
+<div class="guidance-section glass">
+
+<h3>Emergency Type</h3>
+
+<p id="type">
+Medical Emergency
+</p>
+
+</div>
+
+<div class="guidance-section glass">
+
+<h3>AI Analysis</h3>
+
+<p>
+The emergency appears to require immediate medical attention.
+</p>
+
+</div>
+
+<div class="guidance-section glass">
+
+<h3>Safety Instructions</h3>
+
+<div id="guidanceText">
+
+✓ Stay Calm
+
+<br><br>
+
+✓ Call Emergency Services
+
+<br><br>
+
+✓ Check Breathing
+
+<br><br>
+
+✓ Monitor Patient Condition
+
+</div>
+
+</div>
+
+<div class="guidance-actions">
+
+<button class="btn"
+onclick="speakGuidance(document.getElementById('guidanceText').innerText)">
+
+🔊 Read Aloud
+
+</button>
+
+<button class="btn"
+onclick="speechSynthesis.pause()">
+
+⏸ Pause
+
+</button>
+
+<button class="btn"
+onclick="speechSynthesis.resume()">
+
+▶ Resume
+
+</button>
+
+<button class="btn"
+onclick="stopSpeech()">
+
+⏹ Stop
+
+</button>
+
+</div>
+
+</div>
+
+</section>
+
+<script src="js/guidance.js"></script>
+
+</body>
+
+</html>

@@ -1,0 +1,252 @@
+<!DOCTYPE html>
+
+<html lang="en">
+
+<head>
+
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>Sign Up | VoiceAI Rescue</title>
+
+<link rel="stylesheet" href="css/style.css">
+
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+
+<script src="https://unpkg.com/@lottiefiles/lottie-player@latest/dist/lottie-player.js"></script>
+
+<style>
+
+.signup-container{
+
+min-height:100vh;
+
+display:flex;
+
+justify-content:center;
+align-items:center;
+
+padding:40px;
+
+gap:40px;
+
+}
+
+.signup-left{
+
+flex:1;
+
+display:flex;
+
+justify-content:center;
+align-items:center;
+
+position:relative;
+
+}
+
+.signup-right{
+
+flex:1;
+
+max-width:500px;
+
+padding:50px;
+
+border-radius:30px;
+
+}
+
+.signup-right h1{
+
+font-size:3rem;
+
+margin-bottom:10px;
+
+}
+
+.signup-right p{
+
+opacity:.8;
+
+margin-bottom:30px;
+
+}
+
+.google-signup{
+
+width:100%;
+
+padding:18px;
+
+border:none;
+
+border-radius:50px;
+
+font-size:1rem;
+
+font-weight:600;
+
+cursor:pointer;
+
+background:white;
+
+color:black;
+
+transition:.3s;
+
+}
+
+.google-signup:hover{
+
+transform:translateY(-3px);
+
+box-shadow:0 0 20px rgba(255,255,255,.3);
+
+}
+
+.back-link{
+
+display:inline-block;
+
+margin-top:20px;
+
+text-decoration:none;
+
+color:#ff3b3b;
+
+font-weight:600;
+
+}
+
+.ai-badge{
+
+position:absolute;
+
+background:#4facfe;
+
+padding:10px 15px;
+
+border-radius:20px;
+
+color:white;
+
+font-weight:600;
+
+top:80px;
+
+left:50px;
+
+animation:float 3s infinite;
+
+}
+
+@keyframes float{
+
+0%{
+transform:translateY(0);
+}
+
+50%{
+transform:translateY(-10px);
+}
+
+100%{
+transform:translateY(0);
+}
+
+}
+
+@media(max-width:900px){
+
+.signup-container{
+
+flex-direction:column;
+
+}
+
+.signup-right{
+
+width:100%;
+
+}
+
+}
+
+</style>
+
+</head>
+
+<body>
+
+<div class="signup-container">
+
+<div class="signup-left">
+
+<div class="ai-badge">
+
+🤖 AI Powered
+
+</div>
+
+<lottie-player
+
+src="https://assets10.lottiefiles.com/packages/lf20_qp1q7mct.json"
+
+background="transparent"
+
+speed="1"
+
+style="width:500px;height:500px;"
+
+loop
+
+autoplay>
+
+</lottie-player>
+
+</div>
+
+<div class="signup-right glass">
+
+<h1>
+Create Account 🚀
+</h1>
+
+<p>
+Join VoiceAI Rescue and get access to AI-powered emergency assistance, voice recognition, location services, and emergency guidance.
+</p>
+
+<button
+class="google-signup"
+onclick="googleLogin()">
+
+Continue with Google
+
+</button>
+
+<p style="margin-top:25px;">
+
+Already have an account?
+
+<a href="login.html">
+Login
+</a>
+
+</p>
+
+<a href="index.html" class="back-link">
+
+← Back To Home
+
+</a>
+
+</div>
+
+</div>
+
+<script type="module" src="js/auth.js"></script>
+
+</body>
+
+</html>
