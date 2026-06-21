@@ -1,0 +1,779 @@
+/* =========================
+   VOICE EMERGENCY ASSISTANT
+   PREMIUM HACKATHON UI
+========================= */
+
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700;800&display=swap');
+
+:root{
+
+--primary:#ff3b3b;
+--primary-light:#ff6666;
+--secondary:#4facfe;
+
+--dark-bg:#050816;
+--dark-surface:#101827;
+--dark-card:#131d31;
+
+--light-bg:#f5f8ff;
+--light-surface:#ffffff;
+
+--text-light:#ffffff;
+--text-dark:#111827;
+
+--success:#00d084;
+--warning:#ffb020;
+
+--shadow:0 10px 40px rgba(0,0,0,.25);
+
+--glass-bg:rgba(255,255,255,.08);
+--glass-border:rgba(255,255,255,.12);
+
+--radius:20px;
+
+}
+
+/* ===================
+   DARK / LIGHT MODE
+=================== */
+
+body.light{
+
+--bg:var(--light-bg);
+--surface:var(--light-surface);
+--card:#ffffff;
+--text:#111827;
+
+}
+
+body{
+
+--bg:var(--dark-bg);
+--surface:var(--dark-surface);
+--card:var(--dark-card);
+--text:#ffffff;
+
+font-family:'Poppins',sans-serif;
+background:var(--bg);
+color:var(--text);
+
+margin:0;
+padding:0;
+
+overflow-x:hidden;
+
+transition:.4s;
+
+}
+
+/* ===================
+   SCROLLBAR
+=================== */
+
+::-webkit-scrollbar{
+width:8px;
+}
+
+::-webkit-scrollbar-thumb{
+background:var(--primary);
+border-radius:50px;
+}
+
+/* ===================
+   GLASSMORPHISM
+=================== */
+
+.glass{
+
+background:var(--glass-bg);
+
+backdrop-filter:blur(15px);
+
+-webkit-backdrop-filter:blur(15px);
+
+border:1px solid var(--glass-border);
+
+box-shadow:var(--shadow);
+
+}
+
+/* ===================
+   NAVBAR
+=================== */
+
+.navbar{
+
+position:sticky;
+top:0;
+
+display:flex;
+justify-content:space-between;
+align-items:center;
+
+padding:18px 8%;
+
+z-index:999;
+
+}
+
+.logo{
+
+font-size:1.5rem;
+font-weight:700;
+
+color:var(--primary);
+
+}
+
+.navbar ul{
+
+display:flex;
+gap:25px;
+
+list-style:none;
+
+padding:0;
+margin:0;
+
+}
+
+.navbar ul li a{
+
+text-decoration:none;
+color:var(--text);
+
+font-weight:500;
+
+transition:.3s;
+
+}
+
+.navbar ul li a:hover{
+
+color:var(--primary);
+
+}
+
+/* ===================
+   BUTTONS
+=================== */
+
+.btn{
+
+padding:14px 28px;
+
+border:none;
+
+border-radius:50px;
+
+cursor:pointer;
+
+text-decoration:none;
+
+display:inline-block;
+
+font-weight:600;
+
+background:linear-gradient(
+135deg,
+#ff3b3b,
+#ff7676
+);
+
+color:white;
+
+transition:.4s;
+
+}
+
+.btn:hover{
+
+transform:translateY(-5px);
+
+box-shadow:
+0 0 20px #ff3b3b,
+0 0 40px rgba(255,59,59,.4);
+
+}
+
+.secondary{
+
+background:linear-gradient(
+135deg,
+#4facfe,
+#00f2fe
+);
+
+}
+
+/* ===================
+   HERO SECTION
+=================== */
+
+.hero{
+
+min-height:100vh;
+
+display:flex;
+justify-content:space-between;
+align-items:center;
+
+padding:0 8%;
+
+gap:60px;
+
+}
+
+.hero-content{
+
+flex:1;
+
+}
+
+.hero h1{
+
+font-size:4rem;
+font-weight:800;
+
+line-height:1.1;
+
+margin-bottom:20px;
+
+}
+
+.hero p{
+
+font-size:1.2rem;
+
+opacity:.8;
+
+margin-bottom:30px;
+
+}
+
+.hero-buttons{
+
+display:flex;
+gap:20px;
+
+}
+
+.hero-image{
+
+flex:1;
+
+display:flex;
+justify-content:center;
+
+}
+
+.hero-image img{
+
+width:100%;
+max-width:550px;
+
+animation:float 4s ease-in-out infinite;
+
+}
+
+/* ===================
+   FLOAT ANIMATION
+=================== */
+
+@keyframes float{
+
+0%{
+transform:translateY(0);
+}
+
+50%{
+transform:translateY(-20px);
+}
+
+100%{
+transform:translateY(0);
+}
+
+}
+
+/* ===================
+   STATS SECTION
+=================== */
+
+.stats{
+
+padding:80px 8%;
+
+display:grid;
+
+grid-template-columns:
+repeat(auto-fit,minmax(250px,1fr));
+
+gap:25px;
+
+}
+
+.card{
+
+padding:40px;
+
+text-align:center;
+
+border-radius:20px;
+
+transition:.4s;
+
+}
+
+.card:hover{
+
+transform:translateY(-10px);
+
+}
+
+.card h2{
+
+font-size:2rem;
+
+color:var(--primary);
+
+}
+
+/* ===================
+   FEATURES
+=================== */
+
+.features{
+
+padding:100px 8%;
+
+text-align:center;
+
+}
+
+.features h2{
+
+font-size:2.5rem;
+
+margin-bottom:50px;
+
+}
+
+.feature-grid{
+
+display:grid;
+
+grid-template-columns:
+repeat(auto-fit,minmax(250px,1fr));
+
+gap:25px;
+
+}
+
+.feature-card{
+
+padding:35px;
+
+border-radius:20px;
+
+transition:.4s;
+
+}
+
+.feature-card:hover{
+
+transform:translateY(-10px);
+
+}
+
+/* ===================
+   AUTH PAGES
+=================== */
+
+.auth-container{
+
+height:100vh;
+
+display:flex;
+
+justify-content:center;
+align-items:center;
+
+padding:20px;
+
+}
+
+.auth-card{
+
+width:420px;
+
+padding:40px;
+
+border-radius:25px;
+
+text-align:center;
+
+}
+
+.auth-card h1{
+
+margin-bottom:10px;
+
+}
+
+.google-btn{
+
+width:100%;
+
+padding:15px;
+
+margin-top:20px;
+
+border:none;
+
+border-radius:50px;
+
+font-size:1rem;
+
+cursor:pointer;
+
+font-weight:600;
+
+background:white;
+
+}
+
+/* ===================
+   DASHBOARD
+=================== */
+
+.dashboard{
+
+padding:100px 8%;
+
+}
+
+.cards{
+
+display:grid;
+
+grid-template-columns:
+repeat(auto-fit,minmax(250px,1fr));
+
+gap:25px;
+
+}
+
+.quick-card{
+
+padding:35px;
+
+border-radius:20px;
+
+transition:.4s;
+
+cursor:pointer;
+
+text-decoration:none;
+
+color:var(--text);
+
+}
+
+.quick-card:hover{
+
+transform:translateY(-10px);
+
+}
+
+/* ===================
+   VOICE PAGE
+=================== */
+
+.voice-container{
+
+padding:80px 8%;
+
+text-align:center;
+
+}
+
+.mic-circle{
+
+width:170px;
+height:170px;
+
+border-radius:50%;
+
+margin:auto;
+
+display:flex;
+justify-content:center;
+align-items:center;
+
+font-size:70px;
+
+background:linear-gradient(
+135deg,
+#ff3b3b,
+#ff7777
+);
+
+animation:pulse 2s infinite;
+
+}
+
+@keyframes pulse{
+
+0%{
+
+box-shadow:
+0 0 0 0 rgba(255,59,59,.7);
+
+}
+
+100%{
+
+box-shadow:
+0 0 0 50px rgba(255,59,59,0);
+
+}
+
+}
+
+.output{
+
+padding:30px;
+
+margin-top:30px;
+
+border-radius:20px;
+
+}
+
+/* ===================
+   MAP SECTION
+=================== */
+
+#map{
+
+width:100%;
+
+height:600px;
+
+border-radius:20px;
+
+margin-top:20px;
+
+}
+
+/* ===================
+   PROFILE
+=================== */
+
+.profile-card{
+
+max-width:600px;
+
+margin:auto;
+
+padding:40px;
+
+border-radius:25px;
+
+text-align:center;
+
+}
+
+.profile-card img{
+
+width:150px;
+height:150px;
+
+border-radius:50%;
+
+object-fit:cover;
+
+}
+
+/* ===================
+   CONTACT FORM
+=================== */
+
+.contact-form{
+
+max-width:700px;
+
+margin:auto;
+
+display:flex;
+
+flex-direction:column;
+
+gap:20px;
+
+}
+
+.contact-form input,
+.contact-form textarea{
+
+padding:15px;
+
+border:none;
+
+border-radius:12px;
+
+outline:none;
+
+}
+
+.contact-form textarea{
+
+height:180px;
+
+resize:none;
+
+}
+
+/* ===================
+   FOOTER
+=================== */
+
+footer{
+
+padding:40px;
+
+text-align:center;
+
+opacity:.7;
+
+}
+
+/* ===================
+   REVEAL ANIMATION
+=================== */
+
+.reveal{
+
+opacity:0;
+
+transform:translateY(50px);
+
+transition:1s;
+
+}
+
+.reveal.show{
+
+opacity:1;
+
+transform:translateY(0);
+
+}
+
+/* ===================
+   LOADING SPINNER
+=================== */
+
+.loader{
+
+width:60px;
+height:60px;
+
+border:5px solid rgba(255,255,255,.2);
+
+border-top:5px solid var(--primary);
+
+border-radius:50%;
+
+animation:spin 1s linear infinite;
+
+}
+
+@keyframes spin{
+
+100%{
+transform:rotate(360deg);
+}
+
+}
+
+/* ===================
+   RESPONSIVE
+=================== */
+
+@media(max-width:992px){
+
+.hero{
+
+flex-direction:column;
+
+text-align:center;
+
+padding-top:100px;
+
+}
+
+.hero h1{
+
+font-size:3rem;
+
+}
+
+.hero-buttons{
+
+justify-content:center;
+
+}
+
+}
+
+@media(max-width:768px){
+
+.navbar{
+
+flex-direction:column;
+
+gap:20px;
+
+}
+
+.navbar ul{
+
+flex-wrap:wrap;
+
+justify-content:center;
+
+}
+
+.hero h1{
+
+font-size:2.4rem;
+
+}
+
+}
+
+@media(max-width:480px){
+
+.hero h1{
+
+font-size:2rem;
+
+}
+
+.btn{
+
+width:100%;
+
+text-align:center;
+
+}
+
+.hero-buttons{
+
+flex-direction:column;
+
+}
+
+}
